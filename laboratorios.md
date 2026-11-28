@@ -24,3 +24,5 @@ Assim que a task estiver resolvida, pressionar o botão `Resolve` (que está na 
 ## Lab 1.3.3
 Na plataforma a central do funcionário se chama `Employee Center`, ela fica dentro do `All > Self-Service > Employee Center`. Uma das coisas que o usuário consegue fazer no `Employee Center` é consultar as requisições feitas.
 > Por exemplo: Para consultar os chamados feitos para o setor de TI, é preciso clicar no botão `Technology Services` e, ao carregar a página, clicar no botão `My Requests` (localizado no canto superior direito).
+
+Uma das observações feitas no exercício é que o `Fred Luddy` consegue enxergar mensagens que seriam destianadas apenas para a equipe interna, acontece que isso só foi possível porque ele possui a role `itil` (por participar de grupos de Management).
