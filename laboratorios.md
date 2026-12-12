@@ -207,3 +207,12 @@ A importação é feita através do `All > System Import Sets > Load Data`, sele
 > Antes de concluir a transferência desses dados, deve ser feito um mapeamento de colunas. O mapeamento dessas colunas pode ser feito de maneira automática com o `Auto Map Matching Fields`, porém, nem todos os campos serão reconhecidos de forma automática. Para fazer o mapeamento manualmente, é através do `Mapping Assist`. Feito o mapeamento, é dado `Save` e na tela do `Transform Map`, é dado o `Transform` para aplicar a transferência dos dados.
 
 ### Atualizando a data importada
+Para acrescentar dados, importando diretamente de algum arquivo externo, é preciso configurar o `Transform Map` para que não ocorra a importação de dados repetidos. O ServiceNow possui uma ópção que mescla automaticamente os dados com base em alguma coluna em específico, essa opção se chama `Coalesce`, escolhendo a coluna correta e deixando o `Coalesce` como `true`, será feito automaticamente a mescla caso o dado já exista na tabela.
+> Para escolher a coluna ideal para deixar o `Coalesce` em `true`, deve-se analisar qual das colunas da tabela serve como um identificador  daquele dado.
+
+### Limpando os dados da tabela temporária
+Nem todas as informações da tabela importada inicialmente são usadas de fato, portanto, concluído todo o processo de importação, uma boa prática é fazer a limpeza dessa tabela temporária. O comando para fazer essa limpeza estará em `All > System Import Sets > Import Set Tables > Cleanup`, serão exibidas todas as tabelas disponíveis no sistema, deve ser selecionada a tabela que os dados serão limpos e deixar marcada a opção `Delete data only`. Feito isso, pressionar `Cleanup`.
+
+## Lab 4.4.1
+### Explorando estrutura de dados
+O ServiceNow possui uma função que mostra visualmente quais tabelas usaram como base outras, essa função se chama `Show Schema Links`, localizado na área `Related Links` dentro da tabela selecionada em `All > System Definition > Tables`.
