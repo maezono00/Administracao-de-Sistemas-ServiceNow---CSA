@@ -185,3 +185,25 @@ Para criar uma coluna dentro dessa tabela, é preciso estar com a tabela desejad
 
 Para editar as colunas presentes da tabela, clique nos três pontinhos do cabeçalho e selecione `Configure > List Layout`, a interface exibida para editar as colunas da tabela se chama `List Collector`.
 > Feitas as alterações, pressionar em `Submit`.
+
+## Lab 4.2.1
+### Regras de controle de acesso
+É um formulário onde controle o que os usuários do sistema são permitidos a fazer, nesse formulário tem um campo chamado `Decision Types`, esse formulário tem como opções: `Allow if` e `Deny unless`. O `Deny unless` é analisado primeiro e o `Allow if` por último.
+
+> No ACL (Access Control Lists), tanto em nível de `Tabela` como em nível de `Campo`, ele compara da mais **específica** para a **geral**.
+
+No ServiceNow tem a opção `Elevate Role`.
+
+Para que o `Deny Unless` tenha efeito de fato em um formulário, é preciso adicionar o campo `Applies to` com o `Form Builder`, assim, é possível inserir as condições necessárias pro `Deny Unless` funcionar.
+
+É possível permitir que o campo de uma tabela esteja limitado a dar `Update` (Write). Para isso, é preciso que já esteja criada a `role` específica para o caso, logo, é possível, no `Access Control (ACL)`, editar a regra desejada, inserir o campo desejado ao lado do `Name` (Nome da tabela) e, no campo `Role` da página, adicionar a `role` desejada.<br>
+Para facilitar quais usuários terão acesso a essa `role`, é interessante criar um grupo, cadastrar a `role` e inserir os usuários desejados no grupo, portanto, ao ser adicionado no grupo, o usuário automaticamente receberá a `role`.
+> Após fazer a alteração no `Access Control`, ir com o botão direito no cabeçalho do formulário e pressionar `Insert and Stay`, dessa forma, será criado o conjunto de regras específico pro campo esperado.
+
+## Lab 4.3.1
+### Importando data
+Ao importar data para o ServiceNow, o arquivo ficará no `Import Set Table`, no aguardo para qual tipo de informação esse arquivo se transformará. Um detalhe importante, antes de fazer a importação desses dados, é preciso configurar a tabela da plataforma, deixando/inserindo somente as colunas presentes no dado a ser importado.<br>
+A importação é feita através do `All > System Import Sets > Load Data`, selecionando `Create Table` para criar uma tabela que receberá os dados temporariamente e carregar o arquivo pretendido. Feita a importação, ir em `All > System Import Sets > Create Transform Map`, dar um nome ao `Transform Map`, indicar a tabela temporária criada e depois a tabela de que receberá esses dados de fato.<br>
+> Antes de concluir a transferência desses dados, deve ser feito um mapeamento de colunas. O mapeamento dessas colunas pode ser feito de maneira automática com o `Auto Map Matching Fields`, porém, nem todos os campos serão reconhecidos de forma automática. Para fazer o mapeamento manualmente, é através do `Mapping Assist`. Feito o mapeamento, é dado `Save` e na tela do `Transform Map`, é dado o `Transform` para aplicar a transferência dos dados.
+
+### Atualizando a data importada
