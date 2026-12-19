@@ -227,3 +227,8 @@ Para consultar quais Artigos estão como `Unpublished`, basta ir em `All > Knowl
 ## Lab 5.2.1
 
 ## Lab 5.3.1
+
+# Lab 6
+
+## Lab 6.1.1
+
