@@ -220,5 +220,10 @@ O ServiceNow possui uma função que mostra visualmente quais tabelas usaram com
 # Lab 5
 
 
-
 ## Lab 5.1.1
+Para consultar quais Artigos estão como `Unpublished`, basta ir em `All > Knowledge > Articles > Unpublished`. 
+> Essa consulta é útil para quando se importa um artigo e sem querer o pop-up, que indica o ID do Artigo publicado, é fechado. Direto desse pop-up era possível abrir o artigo e fazer as edições necessárias para publicá-lo.
+
+## Lab 5.2.1
+
+## Lab 5.3.1
